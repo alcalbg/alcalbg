@@ -1,6 +1,6 @@
 ### Hi there 👋 I'm Milos, a senior software engineer and entrepreneur.
 
-I have over 15 years of experience developing web services and applications, including open-source projects like [FileGator](https://github.com/filegator/filegator) and [GoTuna](https://github.com/gotuna/gotuna), as well as commercial services like [LinkPreview API](https://www.linkpreview.net) and [VanillaVoice](https://www.vanillavoice.com/). I have also been responsible for security reviews, vulnerability mitigation, and secure architecture decisions.
+I have over 15 years of experience developing web services and applications, including open-source projects like [FileGator](https://github.com/filegator/filegator) and [MOB3](https://github.com/mob3net/mob3), as well as commercial services like [LinkPreview API](https://www.linkpreview.net) and [VanillaVoice](https://www.vanillavoice.com/). I have also been responsible for security reviews, vulnerability mitigation, and secure architecture decisions.
 
 I've had the opportunity to contribute my skills to various international companies as both a developer and a team lead.
 
